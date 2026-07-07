@@ -1,0 +1,2239 @@
+[
+  {
+    "word": "Güneş",
+    "translation": "Sun",
+    "level": "A1",
+    "example": "Güneş sabah erkenden doğdu."
+  },
+  {
+    "word": "Ay",
+    "translation": "Moon",
+    "level": "A1",
+    "example": "Ay bu gece çok parlaktı."
+  },
+  {
+    "word": "Yıldız",
+    "translation": "Star",
+    "level": "A1",
+    "example": "Gökyüzünde birçok yıldız vardı."
+  },
+  {
+    "word": "Deniz",
+    "translation": "Sea",
+    "level": "A1",
+    "example": "Deniz bugün oldukça sakindi."
+  },
+  {
+    "word": "Orman",
+    "translation": "Forest",
+    "level": "A1",
+    "example": "Ormanda uzun bir yürüyüş yaptık."
+  },
+  {
+    "word": "Dağ",
+    "translation": "Mountain",
+    "level": "A1",
+    "example": "Dağın zirvesi karla kaplıydı."
+  },
+  {
+    "word": "Nehir",
+    "translation": "River",
+    "level": "A1",
+    "example": "Nehir köyün yanından geçiyor."
+  },
+  {
+    "word": "Ağaç",
+    "translation": "Tree",
+    "level": "A1",
+    "example": "Bahçedeki ağaç çok büyüktü."
+  },
+  {
+    "word": "Çiçek",
+    "translation": "Flower",
+    "level": "A1",
+    "example": "Çiçekler baharda açar."
+  },
+  {
+    "word": "Kuş",
+    "translation": "Bird",
+    "level": "A1",
+    "example": "Kuş ağacın dalına kondu."
+  },
+  {
+    "word": "Kedi",
+    "translation": "Cat",
+    "level": "A1",
+    "example": "Kedi pencerenin önünde uyuyordu."
+  },
+  {
+    "word": "Köpek",
+    "translation": "Dog",
+    "level": "A1",
+    "example": "Köpek parkta koşuyordu."
+  },
+  {
+    "word": "Balık",
+    "translation": "Fish",
+    "level": "A1",
+    "example": "Balık gölde yüzüyordu."
+  },
+  {
+    "word": "Kitap",
+    "translation": "Book",
+    "level": "A1",
+    "example": "Bu kitabı geçen hafta okudum."
+  },
+  {
+    "word": "Kalem",
+    "translation": "Pen",
+    "level": "A1",
+    "example": "Kalemimi masanın üzerinde unuttum."
+  },
+  {
+    "word": "Saat",
+    "translation": "Clock",
+    "level": "A1",
+    "example": "Saat tam dokuzu gösteriyordu."
+  },
+  {
+    "word": "Telefon",
+    "translation": "Phone",
+    "level": "A1",
+    "example": "Telefonumun şarjı bitti."
+  },
+  {
+    "word": "Araba",
+    "translation": "Car",
+    "level": "A1",
+    "example": "Arabayı evin önüne park ettim."
+  },
+  {
+    "word": "Bisiklet",
+    "translation": "Bicycle",
+    "level": "A1",
+    "example": "Bisikletle işe gidiyorum."
+  },
+  {
+    "word": "Kahve",
+    "translation": "Coffee",
+    "level": "A1",
+    "example": "Sabahları kahve içmeyi seviyorum."
+  },
+  {
+    "word": "Çay",
+    "translation": "Tea",
+    "level": "A1",
+    "example": "Türk çayı oldukça meşhurdur."
+  },
+  {
+    "word": "Özgürlük",
+    "translation": "Freedom",
+    "level": "B1",
+    "example": "Özgürlük herkes için önemlidir.",
+    "image_query": "person feeling free"
+  },
+  {
+    "word": "Mutluluk",
+    "translation": "Happiness",
+    "level": "B1",
+    "example": "Mutluluk bazen küçük şeylerde saklıdır.",
+    "image_query": "happy people laughing"
+  },
+  {
+    "word": "Cesaret",
+    "translation": "Courage",
+    "level": "B1",
+    "example": "Cesaret bazen ilk adımı atmaktır.",
+    "image_query": "person overcoming fear"
+  },
+  {
+    "word": "Umut",
+    "translation": "Hope",
+    "level": "B1",
+    "example": "Umut insanı ileriye taşır.",
+    "image_query": "hopeful person"
+  },
+  {
+    "word": "Sabır",
+    "translation": "Patience",
+    "level": "B1",
+    "example": "Sabır birçok zorluğu aşmamıza yardımcı olur.",
+    "image_query": "person waiting calmly"
+  },
+  {
+    "word": "Şefkat",
+    "translation": "Compassion",
+    "level": "B2",
+    "example": "Şefkat insanlar arasındaki bağı güçlendirir.",
+    "image_query": "person helping another person"
+  },
+  {
+    "word": "Başarı",
+    "translation": "Success",
+    "level": "B1",
+    "example": "Başarı uzun bir çalışmanın sonucudur.",
+    "image_query": "successful person celebrating"
+  },
+  {
+    "word": "Merak",
+    "translation": "Curiosity",
+    "level": "B1",
+    "example": "Merak öğrenmenin başlangıcıdır.",
+    "image_query": "curious person exploring"
+  },
+  {
+    "word": "Hayal",
+    "translation": "Dream",
+    "level": "B1",
+    "example": "Hayaller bazen gerçeğe dönüşür.",
+    "image_query": "person dreaming"
+  },
+  {
+    "word": "Göl",
+    "translation": "Lake",
+    "level": "A1",
+    "example": "Köyün yakınında küçük bir göl vardı."
+  },
+  {
+    "word": "Ova",
+    "translation": "Plain",
+    "level": "A1",
+    "example": "Ova bahar aylarında yemyeşil olur."
+  },
+  {
+    "word": "Vadi",
+    "translation": "Valley",
+    "level": "A1",
+    "example": "Vadinin içinden ince bir patika geçiyordu."
+  },
+  {
+    "word": "Çöl",
+    "translation": "Desert",
+    "level": "A1",
+    "example": "Çölde gündüzleri sıcak, geceleri soğuk olur."
+  },
+  {
+    "word": "Ada",
+    "translation": "Island",
+    "level": "A1",
+    "example": "Tekneyle küçük bir adaya gittik."
+  },
+  {
+    "word": "Şelale",
+    "translation": "Waterfall",
+    "level": "A1",
+    "example": "Şelalenin sesi kilometrelerce duyulabiliyordu."
+  },
+  {
+    "word": "Mağara",
+    "translation": "Cave",
+    "level": "A2",
+    "example": "Mağaranın içi oldukça karanlıktı."
+  },
+  {
+    "word": "Kum",
+    "translation": "Sand",
+    "level": "A2",
+    "example": "Çocuklar kumdan kale yaptı."
+  },
+  {
+    "word": "Taş",
+    "translation": "Stone",
+    "level": "A2",
+    "example": "Yolda büyük bir taşa çarptım."
+  },
+  {
+    "word": "Toprak",
+    "translation": "Soil",
+    "level": "A2",
+    "example": "Bahçedeki toprak çok verimliydi."
+  },
+  {
+    "word": "Bulut",
+    "translation": "Cloud",
+    "level": "A2",
+    "example": "Gökyüzü kara bulutlarla kaplandı."
+  },
+  {
+    "word": "Rüzgar",
+    "translation": "Wind",
+    "level": "A2",
+    "example": "Rüzgar bütün gece şiddetli esti."
+  },
+  {
+    "word": "Yaprak",
+    "translation": "Leaf",
+    "level": "A1",
+    "example": "Sonbaharda yapraklar sararıp döküldü."
+  },
+  {
+    "word": "Kök",
+    "translation": "Root",
+    "level": "A1",
+    "example": "Ağacın kökleri toprağın derinliklerine uzanıyordu."
+  },
+  {
+    "word": "Dal",
+    "translation": "Branch",
+    "level": "A1",
+    "example": "Kuş ince bir dalın üzerine kondu."
+  },
+  {
+    "word": "Tohum",
+    "translation": "Seed",
+    "level": "A1",
+    "example": "Bahçıvan tohumları toprağa serpti."
+  },
+  {
+    "word": "Ot",
+    "translation": "Grass",
+    "level": "A2",
+    "example": "Bahçedeki otları haftada bir kesiyoruz."
+  },
+  {
+    "word": "Çimen",
+    "translation": "Lawn",
+    "level": "A2",
+    "example": "Çocuklar yeşil çimenlerin üzerinde oynadı."
+  },
+  {
+    "word": "Gül",
+    "translation": "Rose",
+    "level": "A2",
+    "example": "Ona kırmızı bir gül hediye ettim."
+  },
+  {
+    "word": "Papatya",
+    "translation": "Daisy",
+    "level": "A2",
+    "example": "Kırda beyaz papatyalar açmıştı."
+  },
+  {
+    "word": "Orkide",
+    "translation": "Orchid",
+    "level": "A2",
+    "example": "Salonda mor bir orkide vardı."
+  },
+  {
+    "word": "At",
+    "translation": "Horse",
+    "level": "A1",
+    "example": "Çiftlikte hızlı koşan bir at gördük."
+  },
+  {
+    "word": "İnek",
+    "translation": "Cow",
+    "level": "A1",
+    "example": "İnek her sabah sağılıyordu."
+  },
+  {
+    "word": "Koyun",
+    "translation": "Sheep",
+    "level": "A1",
+    "example": "Sürüde elli koyun vardı."
+  },
+  {
+    "word": "Keçi",
+    "translation": "Goat",
+    "level": "A1",
+    "example": "Keçi dağın yamacında otluyordu."
+  },
+  {
+    "word": "Tavuk",
+    "translation": "Chicken",
+    "level": "A1",
+    "example": "Tavuk bahçede yumurta bıraktı."
+  },
+  {
+    "word": "Horoz",
+    "translation": "Rooster",
+    "level": "A1",
+    "example": "Horoz her sabah şafakta öttü."
+  },
+  {
+    "word": "Ördek",
+    "translation": "Duck",
+    "level": "A1",
+    "example": "Ördek gölde yavrularıyla yüzüyordu."
+  },
+  {
+    "word": "Kaz",
+    "translation": "Goose",
+    "level": "A1",
+    "example": "Kazlar sonbaharda göç etti."
+  },
+  {
+    "word": "Aslan",
+    "translation": "Lion",
+    "level": "A1",
+    "example": "Aslan sürüsünün lideri gibi görünüyordu."
+  },
+  {
+    "word": "Kaplan",
+    "translation": "Tiger",
+    "level": "A1",
+    "example": "Kaplan ormanda sessizce avını izledi."
+  },
+  {
+    "word": "Fil",
+    "translation": "Elephant",
+    "level": "A1",
+    "example": "Fil hortumuyla su içiyordu."
+  },
+  {
+    "word": "Zürafa",
+    "translation": "Giraffe",
+    "level": "A1",
+    "example": "Zürafa uzun boynuyla yapraklara uzandı."
+  },
+  {
+    "word": "Maymun",
+    "translation": "Monkey",
+    "level": "A1",
+    "example": "Maymun ağaçtan ağaça atlayarak ilerledi."
+  },
+  {
+    "word": "Ayı",
+    "translation": "Bear",
+    "level": "A2",
+    "example": "Ayı kışın uzun süre uyuyakaldı."
+  },
+  {
+    "word": "Kurt",
+    "translation": "Wolf",
+    "level": "A2",
+    "example": "Kurt sürüsü geceleri av yapar."
+  },
+  {
+    "word": "Tilki",
+    "translation": "Fox",
+    "level": "A2",
+    "example": "Tilki tavuk kümesinin etrafında dolaştı."
+  },
+  {
+    "word": "Tavşan",
+    "translation": "Rabbit",
+    "level": "A2",
+    "example": "Tavşan hızla tarlaya doğru kaçtı."
+  },
+  {
+    "word": "Sincap",
+    "translation": "Squirrel",
+    "level": "A2",
+    "example": "Sincap kışa hazırlık için fındık topladı."
+  },
+  {
+    "word": "Yılan",
+    "translation": "Snake",
+    "level": "A2",
+    "example": "Yılan taşların arasına gizlendi."
+  },
+  {
+    "word": "Kaplumbağa",
+    "translation": "Turtle",
+    "level": "A2",
+    "example": "Kaplumbağa çok yavaş ama kararlı hareket etti."
+  },
+  {
+    "word": "Kelebek",
+    "translation": "Butterfly",
+    "level": "A2",
+    "example": "Rengarenk bir kelebek çiçeğin üzerine kondu."
+  },
+  {
+    "word": "Arı",
+    "translation": "Bee",
+    "level": "A2",
+    "example": "Arı çiçekten çiçeğe uçarak bal topladı."
+  },
+  {
+    "word": "Karınca",
+    "translation": "Ant",
+    "level": "A2",
+    "example": "Karıncalar sırayla yiyecek taşıyordu."
+  },
+  {
+    "word": "Örümcek",
+    "translation": "Spider",
+    "level": "A2",
+    "example": "Örümcek köşeye ince bir ağ ördü."
+  },
+  {
+    "word": "Fare",
+    "translation": "Mouse",
+    "level": "A2",
+    "example": "Fare mutfakta peynir arıyordu."
+  },
+  {
+    "word": "Yunus",
+    "translation": "Dolphin",
+    "level": "A2",
+    "example": "Yunuslar teknenin yanında sıçrayarak yüzdü."
+  },
+  {
+    "word": "Defter",
+    "translation": "Notebook",
+    "level": "A1",
+    "example": "Notlarımı küçük bir deftere yazıyorum."
+  },
+  {
+    "word": "Silgi",
+    "translation": "Eraser",
+    "level": "A1",
+    "example": "Kalemle çizdiğim çizgiyi silgiyle sildim."
+  },
+  {
+    "word": "Cetvel",
+    "translation": "Ruler",
+    "level": "A1",
+    "example": "Cetvelle düz bir çizgi çizdim."
+  },
+  {
+    "word": "Çanta",
+    "translation": "Bag",
+    "level": "A1",
+    "example": "Çantamı okula unuttum."
+  },
+  {
+    "word": "Bilgisayar",
+    "translation": "Computer",
+    "level": "A1",
+    "example": "Bilgisayarım aniden kapandı."
+  },
+  {
+    "word": "Televizyon",
+    "translation": "Television",
+    "level": "A1",
+    "example": "Akşamları televizyonda haberleri izleriz."
+  },
+  {
+    "word": "Radyo",
+    "translation": "Radio",
+    "level": "A1",
+    "example": "Arabada eski şarkılar radyodan çalıyordu."
+  },
+  {
+    "word": "Kamera",
+    "translation": "Camera",
+    "level": "A1",
+    "example": "Fotoğrafçı yeni kamerasıyla manzarayı çekti."
+  },
+  {
+    "word": "Anahtar",
+    "translation": "Key",
+    "level": "A2",
+    "example": "Ev anahtarımı cebimde bulamadım."
+  },
+  {
+    "word": "Kapı",
+    "translation": "Door",
+    "level": "A2",
+    "example": "Rüzgar yüzünden kapı aniden çarptı."
+  },
+  {
+    "word": "Pencere",
+    "translation": "Window",
+    "level": "A2",
+    "example": "Pencereden içeri temiz hava girdi."
+  },
+  {
+    "word": "Masa",
+    "translation": "Table",
+    "level": "A2",
+    "example": "Yemek masaya hazırlandı."
+  },
+  {
+    "word": "Sandalye",
+    "translation": "Chair",
+    "level": "A2",
+    "example": "Bu sandalye biraz sallanıyor."
+  },
+  {
+    "word": "Lamba",
+    "translation": "Lamp",
+    "level": "A2",
+    "example": "Odadaki lamba loş bir ışık veriyordu."
+  },
+  {
+    "word": "Ayna",
+    "translation": "Mirror",
+    "level": "A2",
+    "example": "Aynada kendine uzun uzun baktı."
+  },
+  {
+    "word": "Makas",
+    "translation": "Scissors",
+    "level": "A2",
+    "example": "Kağıdı makasla düzgünce kestim."
+  },
+  {
+    "word": "Otobüs",
+    "translation": "Bus",
+    "level": "A1",
+    "example": "Otobüs bu sabah beş dakika geç kalktı."
+  },
+  {
+    "word": "Tren",
+    "translation": "Train",
+    "level": "A1",
+    "example": "Tren istasyona tam saatinde girdi."
+  },
+  {
+    "word": "Uçak",
+    "translation": "Airplane",
+    "level": "A1",
+    "example": "Uçak havalanırken hafif sarsıldı."
+  },
+  {
+    "word": "Gemi",
+    "translation": "Ship",
+    "level": "A1",
+    "example": "Büyük bir gemi limana yanaştı."
+  },
+  {
+    "word": "Tekne",
+    "translation": "Boat",
+    "level": "A1",
+    "example": "Küçük bir tekneyle adaya geçtik."
+  },
+  {
+    "word": "Motosiklet",
+    "translation": "Motorcycle",
+    "level": "A1",
+    "example": "Motosikletiyle dar sokaklardan hızla geçti."
+  },
+  {
+    "word": "Kamyon",
+    "translation": "Truck",
+    "level": "A2",
+    "example": "Kamyon ağır bir yük taşıyordu."
+  },
+  {
+    "word": "Taksi",
+    "translation": "Taxi",
+    "level": "A2",
+    "example": "Yağmurda taksi bulmak zorlaştı."
+  },
+  {
+    "word": "Metro",
+    "translation": "Subway",
+    "level": "A2",
+    "example": "Metroda oturacak yer bulamadım."
+  },
+  {
+    "word": "Tramvay",
+    "translation": "Tram",
+    "level": "A2",
+    "example": "Tramvay şehrin merkezinden geçiyor."
+  },
+  {
+    "word": "Helikopter",
+    "translation": "Helicopter",
+    "level": "A2",
+    "example": "Helikopter dağın üzerinde alçaktan uçtu."
+  },
+  {
+    "word": "Kayık",
+    "translation": "Rowboat",
+    "level": "A2",
+    "example": "Gölde küçük bir kayıkla gezdik."
+  },
+  {
+    "word": "Kaykay",
+    "translation": "Skateboard",
+    "level": "A2",
+    "example": "Çocuk parkta kaykayla kaymayı öğreniyordu."
+  },
+  {
+    "word": "Su",
+    "translation": "Water",
+    "level": "A1",
+    "example": "Susadığımda bir bardak su içtim."
+  },
+  {
+    "word": "Süt",
+    "translation": "Milk",
+    "level": "A1",
+    "example": "Kahvaltıda sıcak süt içmeyi severim."
+  },
+  {
+    "word": "Ekmek",
+    "translation": "Bread",
+    "level": "A1",
+    "example": "Fırından taze ekmek aldım."
+  },
+  {
+    "word": "Peynir",
+    "translation": "Cheese",
+    "level": "A1",
+    "example": "Kahvaltıda beyaz peynir yiyoruz."
+  },
+  {
+    "word": "Yumurta",
+    "translation": "Egg",
+    "level": "A1",
+    "example": "Sabah kahvaltısında iki yumurta pişirdim."
+  },
+  {
+    "word": "Tereyağı",
+    "translation": "Butter",
+    "level": "A1",
+    "example": "Ekmeğin üzerine biraz tereyağı sürdüm."
+  },
+  {
+    "word": "Bal",
+    "translation": "Honey",
+    "level": "A1",
+    "example": "Çayıma bir kaşık bal ekledim."
+  },
+  {
+    "word": "Şeker",
+    "translation": "Sugar",
+    "level": "A1",
+    "example": "Kahveme şeker koymayı sevmiyorum."
+  },
+  {
+    "word": "Tuz",
+    "translation": "Salt",
+    "level": "A1",
+    "example": "Yemeğe biraz daha tuz eklendi."
+  },
+  {
+    "word": "Biber",
+    "translation": "Pepper",
+    "level": "A1",
+    "example": "Salataya kırmızı biber doğradım."
+  },
+  {
+    "word": "Et",
+    "translation": "Meat",
+    "level": "A1",
+    "example": "Akşam yemeğinde et pişirdik."
+  },
+  {
+    "word": "Pilav",
+    "translation": "Rice",
+    "level": "A1",
+    "example": "Yanında pilav ve salata vardı."
+  },
+  {
+    "word": "Çorba",
+    "translation": "Soup",
+    "level": "A1",
+    "example": "Kış günlerinde sıcak çorba içmek güzeldir."
+  },
+  {
+    "word": "Salata",
+    "translation": "Salad",
+    "level": "A1",
+    "example": "Yemekten önce hafif bir salata yedik."
+  },
+  {
+    "word": "Meyve",
+    "translation": "Fruit",
+    "level": "A1",
+    "example": "Kahvaltıdan sonra taze meyve yedim."
+  },
+  {
+    "word": "Sebze",
+    "translation": "Vegetable",
+    "level": "A2",
+    "example": "Pazardan taze sebze aldık."
+  },
+  {
+    "word": "Elma",
+    "translation": "Apple",
+    "level": "A2",
+    "example": "Bahçedeki ağaçtan bir elma kopardım."
+  },
+  {
+    "word": "Armut",
+    "translation": "Pear",
+    "level": "A2",
+    "example": "Bu armutlar oldukça tatlıydı."
+  },
+  {
+    "word": "Muz",
+    "translation": "Banana",
+    "level": "A2",
+    "example": "Sabahları kahvaltıda muz yerim."
+  },
+  {
+    "word": "Portakal",
+    "translation": "Orange",
+    "level": "A2",
+    "example": "Kahvaltıda taze portakal suyu içtik."
+  },
+  {
+    "word": "Üzüm",
+    "translation": "Grape",
+    "level": "A2",
+    "example": "Bağdan taze üzüm topladık."
+  },
+  {
+    "word": "Çilek",
+    "translation": "Strawberry",
+    "level": "A2",
+    "example": "Pazarda kırmızı çilekler görünce dayanamadım."
+  },
+  {
+    "word": "Karpuz",
+    "translation": "Watermelon",
+    "level": "A2",
+    "example": "Yaz aylarında serin karpuz yemek çok iyi geliyor."
+  },
+  {
+    "word": "Domates",
+    "translation": "Tomato",
+    "level": "A2",
+    "example": "Salataya birkaç domates dilimledim."
+  },
+  {
+    "word": "Patates",
+    "translation": "Potato",
+    "level": "A2",
+    "example": "Akşam yemeğine patates kızarttık."
+  },
+  {
+    "word": "Soğan",
+    "translation": "Onion",
+    "level": "A2",
+    "example": "Yemeğe kavrulmuş soğan ekledim."
+  },
+  {
+    "word": "Sarımsak",
+    "translation": "Garlic",
+    "level": "A2",
+    "example": "Sosa bir diş sarımsak koydum."
+  },
+  {
+    "word": "Havuç",
+    "translation": "Carrot",
+    "level": "A2",
+    "example": "Tavşana taze havuç verdik."
+  },
+  {
+    "word": "Makarna",
+    "translation": "Pasta",
+    "level": "A2",
+    "example": "Akşam yemeği için makarna haşladım."
+  },
+  {
+    "word": "Zeytin",
+    "translation": "Olive",
+    "level": "A2",
+    "example": "Kahvaltı sofrasında zeytin de vardı."
+  },
+  {
+    "word": "Anne",
+    "translation": "Mother",
+    "level": "A1",
+    "example": "Annem her sabah kahvaltı hazırlar."
+  },
+  {
+    "word": "Baba",
+    "translation": "Father",
+    "level": "A1",
+    "example": "Babam işten akşam geç döndü."
+  },
+  {
+    "word": "Kardeş",
+    "translation": "Sibling",
+    "level": "A1",
+    "example": "Kardeşimle her gün konuşurum."
+  },
+  {
+    "word": "Abla",
+    "translation": "Older sister",
+    "level": "A1",
+    "example": "Ablam bu yıl üniversiteyi bitirdi."
+  },
+  {
+    "word": "Abi",
+    "translation": "Older brother",
+    "level": "A1",
+    "example": "Abim bana araba kullanmayı öğretti."
+  },
+  {
+    "word": "Kız",
+    "translation": "Daughter",
+    "level": "A1",
+    "example": "Onların bir kızı var."
+  },
+  {
+    "word": "Oğul",
+    "translation": "Son",
+    "level": "A1",
+    "example": "Oğulları askere gitti."
+  },
+  {
+    "word": "Dede",
+    "translation": "Grandfather",
+    "level": "A1",
+    "example": "Dedem bize eski hikayeler anlattı."
+  },
+  {
+    "word": "Anneanne",
+    "translation": "Grandmother (maternal)",
+    "level": "A1",
+    "example": "Anneannem yılbaşında hepimizi evine davet etti."
+  },
+  {
+    "word": "Babaanne",
+    "translation": "Grandmother (paternal)",
+    "level": "A1",
+    "example": "Babaannem en güzel börekleri yapar."
+  },
+  {
+    "word": "Teyze",
+    "translation": "Aunt (maternal)",
+    "level": "A1",
+    "example": "Teyzem geçen hafta bizi ziyaret etti."
+  },
+  {
+    "word": "Amca",
+    "translation": "Uncle (paternal)",
+    "level": "A1",
+    "example": "Amcam yurt dışında yaşıyor."
+  },
+  {
+    "word": "Kuzen",
+    "translation": "Cousin",
+    "level": "A1",
+    "example": "Kuzenimle çocukluğumuz boyunca çok vakit geçirdik."
+  },
+  {
+    "word": "Yeğen",
+    "translation": "Niece/Nephew",
+    "level": "A1",
+    "example": "Yeğenim bu yıl okula başladı."
+  },
+  {
+    "word": "Eş",
+    "translation": "Spouse",
+    "level": "A1",
+    "example": "Eşiyle birlikte yeni bir eve taşındılar."
+  },
+  {
+    "word": "Baş",
+    "translation": "Head",
+    "level": "A1",
+    "example": "Sabah kalktığımda başım ağrıyordu."
+  },
+  {
+    "word": "Saç",
+    "translation": "Hair",
+    "level": "A1",
+    "example": "Saçlarını kısacık kestirdi."
+  },
+  {
+    "word": "Yüz",
+    "translation": "Face",
+    "level": "A1",
+    "example": "Yüzünde büyük bir gülümseme vardı."
+  },
+  {
+    "word": "Göz",
+    "translation": "Eye",
+    "level": "A1",
+    "example": "Gözlerinin rengi çok koyuydu."
+  },
+  {
+    "word": "Kulak",
+    "translation": "Ear",
+    "level": "A1",
+    "example": "Kulağıma garip bir ses geldi."
+  },
+  {
+    "word": "Burun",
+    "translation": "Nose",
+    "level": "A1",
+    "example": "Kışın burnum sık sık akıyor."
+  },
+  {
+    "word": "Ağız",
+    "translation": "Mouth",
+    "level": "A1",
+    "example": "Ağzını açıp esnedi."
+  },
+  {
+    "word": "Diş",
+    "translation": "Tooth",
+    "level": "A1",
+    "example": "Dişçiye diş ağrısı için gittim."
+  },
+  {
+    "word": "Dil",
+    "translation": "Tongue",
+    "level": "A1",
+    "example": "Türkçe dilinde birçok güzel kelime var."
+  },
+  {
+    "word": "Boyun",
+    "translation": "Neck",
+    "level": "A1",
+    "example": "Uzun süre çalışınca boynum tutuldu."
+  },
+  {
+    "word": "Omuz",
+    "translation": "Shoulder",
+    "level": "A1",
+    "example": "Çantayı bir omzuna astı."
+  },
+  {
+    "word": "Kol",
+    "translation": "Arm",
+    "level": "A1",
+    "example": "Kolumu kaldırıp öğretmene soru sordum."
+  },
+  {
+    "word": "El",
+    "translation": "Hand",
+    "level": "A2",
+    "example": "Elini uzatıp bana yardım etti."
+  },
+  {
+    "word": "Parmak",
+    "translation": "Finger",
+    "level": "A2",
+    "example": "Parmağını kesti ve biraz kanadı."
+  },
+  {
+    "word": "Bacak",
+    "translation": "Leg",
+    "level": "A2",
+    "example": "Koşudan sonra bacaklarım ağrıdı."
+  },
+  {
+    "word": "Ayak",
+    "translation": "Foot",
+    "level": "A2",
+    "example": "Ayakkabısı ayağına biraz büyük geldi."
+  },
+  {
+    "word": "Sırt",
+    "translation": "Back",
+    "level": "A2",
+    "example": "Ağır çantayı sırtına aldı."
+  },
+  {
+    "word": "Kalp",
+    "translation": "Heart",
+    "level": "A2",
+    "example": "Koşudan sonra kalbim hızlı çarpıyordu."
+  },
+  {
+    "word": "Karın",
+    "translation": "Stomach",
+    "level": "A2",
+    "example": "Çok yemekten karnım ağrıdı."
+  },
+  {
+    "word": "Diz",
+    "translation": "Knee",
+    "level": "A2",
+    "example": "Düşünce dizini sıyırdı."
+  },
+  {
+    "word": "Gömlek",
+    "translation": "Shirt",
+    "level": "A1",
+    "example": "İş için beyaz bir gömlek giydi."
+  },
+  {
+    "word": "Pantolon",
+    "translation": "Trousers",
+    "level": "A1",
+    "example": "Bu pantolon bana biraz uzun geldi."
+  },
+  {
+    "word": "Elbise",
+    "translation": "Dress",
+    "level": "A1",
+    "example": "Düğün için yeni bir elbise aldı."
+  },
+  {
+    "word": "Etek",
+    "translation": "Skirt",
+    "level": "A1",
+    "example": "Yazın çiçekli bir etek giymeyi seviyor."
+  },
+  {
+    "word": "Ceket",
+    "translation": "Jacket",
+    "level": "A1",
+    "example": "Hava serinleyince ceketini giydi."
+  },
+  {
+    "word": "Mont",
+    "translation": "Coat",
+    "level": "A1",
+    "example": "Kış geldiğinde kalın montunu çıkardı."
+  },
+  {
+    "word": "Kazak",
+    "translation": "Sweater",
+    "level": "A1",
+    "example": "Soğuk günlerde yün kazak giyerim."
+  },
+  {
+    "word": "Şapka",
+    "translation": "Hat",
+    "level": "A1",
+    "example": "Güneşten korunmak için şapka taktı."
+  },
+  {
+    "word": "Ayakkabı",
+    "translation": "Shoe",
+    "level": "A1",
+    "example": "Yeni ayakkabılarım ayağımı vurdu."
+  },
+  {
+    "word": "Çorap",
+    "translation": "Sock",
+    "level": "A1",
+    "example": "Sabah farklı renkte çorap giydiğimi fark ettim."
+  },
+  {
+    "word": "Eldiven",
+    "translation": "Glove",
+    "level": "A2",
+    "example": "Kar oynamadan önce eldivenlerini taktı."
+  },
+  {
+    "word": "Atkı",
+    "translation": "Scarf",
+    "level": "A2",
+    "example": "Boynuna kalın bir atkı sardı."
+  },
+  {
+    "word": "Kemer",
+    "translation": "Belt",
+    "level": "A2",
+    "example": "Pantolonuna deri bir kemer taktı."
+  },
+  {
+    "word": "Gözlük",
+    "translation": "Glasses",
+    "level": "A2",
+    "example": "Kitap okurken gözlüğünü takıyor."
+  },
+  {
+    "word": "Cüzdan",
+    "translation": "Wallet",
+    "level": "A2",
+    "example": "Cüzdanımı evde unuttuğumu fark ettim."
+  },
+  {
+    "word": "Yüzük",
+    "translation": "Ring",
+    "level": "A2",
+    "example": "Yüzüğünü kaybedince çok üzüldü."
+  },
+  {
+    "word": "Kolye",
+    "translation": "Necklace",
+    "level": "A2",
+    "example": "Annesinin ona hediye ettiği kolyeyi takıyordu."
+  },
+  {
+    "word": "Bilezik",
+    "translation": "Bracelet",
+    "level": "A2",
+    "example": "Bileziği bileğinde parlıyordu."
+  },
+  {
+    "word": "Pijama",
+    "translation": "Pajamas",
+    "level": "A2",
+    "example": "Akşamları rahat pijamasını giyer."
+  },
+  {
+    "word": "Mayo",
+    "translation": "Swimsuit",
+    "level": "A2",
+    "example": "Denize girmeden önce mayosunu giydi."
+  },
+  {
+    "word": "Ev",
+    "translation": "House",
+    "level": "A1",
+    "example": "Yeni evimize geçen ay taşındık."
+  },
+  {
+    "word": "Oda",
+    "translation": "Room",
+    "level": "A1",
+    "example": "Odamı bugün baştan aşağı temizledim."
+  },
+  {
+    "word": "Mutfak",
+    "translation": "Kitchen",
+    "level": "A1",
+    "example": "Mutfakta annem yemek pişiriyordu."
+  },
+  {
+    "word": "Banyo",
+    "translation": "Bathroom",
+    "level": "A1",
+    "example": "Banyoyu yeniden boyattık."
+  },
+  {
+    "word": "Salon",
+    "translation": "Living room",
+    "level": "A1",
+    "example": "Misafirleri salonda ağırladık."
+  },
+  {
+    "word": "Yatak",
+    "translation": "Bed",
+    "level": "A1",
+    "example": "Yatağımda kitap okumayı severim."
+  },
+  {
+    "word": "Dolap",
+    "translation": "Closet",
+    "level": "A1",
+    "example": "Kıyafetlerimi dolaba düzgünce astım."
+  },
+  {
+    "word": "Halı",
+    "translation": "Carpet",
+    "level": "A1",
+    "example": "Salondaki halıyı temizlemeye götürdük."
+  },
+  {
+    "word": "Perde",
+    "translation": "Curtain",
+    "level": "A1",
+    "example": "Güneş gözümü alınca perdeyi çektim."
+  },
+  {
+    "word": "Merdiven",
+    "translation": "Stairs",
+    "level": "A1",
+    "example": "Merdivenden hızlıca inerken az kalsın düştüm."
+  },
+  {
+    "word": "Bahçe",
+    "translation": "Garden",
+    "level": "A2",
+    "example": "Bahçede domates yetiştiriyoruz."
+  },
+  {
+    "word": "Çatı",
+    "translation": "Roof",
+    "level": "A2",
+    "example": "Fırtınada çatıdan bir parça uçtu."
+  },
+  {
+    "word": "Duvar",
+    "translation": "Wall",
+    "level": "A2",
+    "example": "Duvara yeni bir resim astık."
+  },
+  {
+    "word": "Balkon",
+    "translation": "Balcony",
+    "level": "A2",
+    "example": "Sabah kahvemi balkonda içerim."
+  },
+  {
+    "word": "Koltuk",
+    "translation": "Armchair",
+    "level": "A2",
+    "example": "Yorgun gelip koltuğa kendimi bıraktım."
+  },
+  {
+    "word": "Buzdolabı",
+    "translation": "Refrigerator",
+    "level": "A2",
+    "example": "Buzdolabında hiç yiyecek kalmamıştı."
+  },
+  {
+    "word": "Fırın",
+    "translation": "Oven",
+    "level": "A2",
+    "example": "Fırında kek pişiriyorum."
+  },
+  {
+    "word": "Ocak",
+    "translation": "Stove",
+    "level": "A2",
+    "example": "Ocakta su kaynatıyordum."
+  },
+  {
+    "word": "Çamaşır makinesi",
+    "translation": "Washing machine",
+    "level": "A2",
+    "example": "Çamaşır makinesi bu sabah bozuldu."
+  },
+  {
+    "word": "Bulaşık makinesi",
+    "translation": "Dishwasher",
+    "level": "A2",
+    "example": "Bulaşık makinesini akşam çalıştırdım."
+  },
+  {
+    "word": "Kırmızı",
+    "translation": "Red",
+    "level": "A1",
+    "example": "Duvarları kırmızıya boyamayı düşünüyoruz."
+  },
+  {
+    "word": "Mavi",
+    "translation": "Blue",
+    "level": "A1",
+    "example": "Gökyüzü bugün çok maviydi."
+  },
+  {
+    "word": "Sarı",
+    "translation": "Yellow",
+    "level": "A1",
+    "example": "En sevdiğim renk sarıdır."
+  },
+  {
+    "word": "Yeşil",
+    "translation": "Green",
+    "level": "A1",
+    "example": "Bahçe baharda yemyeşil oldu."
+  },
+  {
+    "word": "Siyah",
+    "translation": "Black",
+    "level": "A1",
+    "example": "Toplantıya siyah bir takım elbise giydi."
+  },
+  {
+    "word": "Beyaz",
+    "translation": "White",
+    "level": "A1",
+    "example": "Kar her yeri beyaza boyadı."
+  },
+  {
+    "word": "Turuncu",
+    "translation": "Orange (color)",
+    "level": "A1",
+    "example": "Gün batımı gökyüzünü turuncuya çevirdi."
+  },
+  {
+    "word": "Mor",
+    "translation": "Purple",
+    "level": "A1",
+    "example": "Duvar kağıdını mor renkte seçtik."
+  },
+  {
+    "word": "Pembe",
+    "translation": "Pink",
+    "level": "A1",
+    "example": "Kız kardeşim pembe rengi çok seviyor."
+  },
+  {
+    "word": "Gri",
+    "translation": "Gray",
+    "level": "A1",
+    "example": "Bugün hava grimsi ve kapalıydı."
+  },
+  {
+    "word": "Kahverengi",
+    "translation": "Brown",
+    "level": "A1",
+    "example": "Yeni ayakkabılarım kahverengi."
+  },
+  {
+    "word": "Lacivert",
+    "translation": "Navy blue",
+    "level": "A1",
+    "example": "Okul üniformamız lacivert renkteydi."
+  },
+  {
+    "word": "Gün",
+    "translation": "Day",
+    "level": "A1",
+    "example": "Bugün oldukça yorucu bir gün oldu."
+  },
+  {
+    "word": "Hafta",
+    "translation": "Week",
+    "level": "A1",
+    "example": "Bu hafta çok yoğun geçti."
+  },
+  {
+    "word": "Yıl",
+    "translation": "Year",
+    "level": "A1",
+    "example": "Bu yıl çok şey değişti."
+  },
+  {
+    "word": "Mevsim",
+    "translation": "Season",
+    "level": "A1",
+    "example": "En sevdiğim mevsim sonbahardır."
+  },
+  {
+    "word": "Sabah",
+    "translation": "Morning",
+    "level": "A1",
+    "example": "Sabah erkenden kalkıp yürüyüşe çıktım."
+  },
+  {
+    "word": "Öğle",
+    "translation": "Noon",
+    "level": "A1",
+    "example": "Öğle vakti güneş tam tepedeydi."
+  },
+  {
+    "word": "Akşam",
+    "translation": "Evening",
+    "level": "A1",
+    "example": "Akşam olunca hava soğudu."
+  },
+  {
+    "word": "Gece",
+    "translation": "Night",
+    "level": "A1",
+    "example": "Gece boyunca hiç uyuyamadım."
+  },
+  {
+    "word": "Dün",
+    "translation": "Yesterday",
+    "level": "A1",
+    "example": "Dün bütün gün evde kaldım."
+  },
+  {
+    "word": "Bugün",
+    "translation": "Today",
+    "level": "A2",
+    "example": "Bugün hiç işe gitmedim."
+  },
+  {
+    "word": "Yarın",
+    "translation": "Tomorrow",
+    "level": "A2",
+    "example": "Yarın erken kalkmam gerekiyor."
+  },
+  {
+    "word": "Dakika",
+    "translation": "Minute",
+    "level": "A2",
+    "example": "Otobüs beş dakika sonra geldi."
+  },
+  {
+    "word": "Saniye",
+    "translation": "Second",
+    "level": "A2",
+    "example": "Sadece birkaç saniye gecikti."
+  },
+  {
+    "word": "Hafta sonu",
+    "translation": "Weekend",
+    "level": "A2",
+    "example": "Hafta sonu ailemi ziyaret edeceğim."
+  },
+  {
+    "word": "Tatil",
+    "translation": "Holiday",
+    "level": "A2",
+    "example": "Yaz tatilinde denize gittik."
+  },
+  {
+    "word": "Hava",
+    "translation": "Weather",
+    "level": "A2",
+    "example": "Bugün hava oldukça güzeldi."
+  },
+  {
+    "word": "Yağmur",
+    "translation": "Rain",
+    "level": "A2",
+    "example": "Sabahtan beri yağmur yağıyor."
+  },
+  {
+    "word": "Kar",
+    "translation": "Snow",
+    "level": "A2",
+    "example": "Gece boyunca kar yağdı."
+  },
+  {
+    "word": "Fırtına",
+    "translation": "Storm",
+    "level": "A2",
+    "example": "Fırtına yüzünden ağaçlar devrildi."
+  },
+  {
+    "word": "Sis",
+    "translation": "Fog",
+    "level": "A2",
+    "example": "Sabah sis yüzünden yol görünmüyordu."
+  },
+  {
+    "word": "Şimşek",
+    "translation": "Lightning",
+    "level": "A2",
+    "example": "Gökyüzünde ardı ardına şimşek çaktı."
+  },
+  {
+    "word": "Gök gürültüsü",
+    "translation": "Thunder",
+    "level": "A2",
+    "example": "Uzaktan gelen gök gürültüsü herkesi ürküttü."
+  },
+  {
+    "word": "Sıcaklık",
+    "translation": "Temperature",
+    "level": "A2",
+    "example": "Bugün sıcaklık otuz dereceyi buldu."
+  },
+  {
+    "word": "Nem",
+    "translation": "Humidity",
+    "level": "A2",
+    "example": "Yazın nem oranı çok yüksek oluyor."
+  },
+  {
+    "word": "Buz",
+    "translation": "Ice",
+    "level": "A2",
+    "example": "Yollar buz tutmuştu."
+  },
+  {
+    "word": "Dolu",
+    "translation": "Hail",
+    "level": "A2",
+    "example": "Dolu yağınca arabalar hasar gördü."
+  },
+  {
+    "word": "Gökkuşağı",
+    "translation": "Rainbow",
+    "level": "A2",
+    "example": "Yağmurdan sonra gökyüzünde gökkuşağı belirdi."
+  },
+  {
+    "word": "Öğretmen",
+    "translation": "Teacher",
+    "level": "A2",
+    "example": "Öğretmenim bize yeni bir konu anlattı."
+  },
+  {
+    "word": "Doktor",
+    "translation": "Doctor",
+    "level": "A2",
+    "example": "Doktor beni dikkatle muayene etti."
+  },
+  {
+    "word": "Mühendis",
+    "translation": "Engineer",
+    "level": "A2",
+    "example": "Mühendis köprünün planını çizdi."
+  },
+  {
+    "word": "Avukat",
+    "translation": "Lawyer",
+    "level": "A2",
+    "example": "Avukatım davayı kazandığımızı söyledi."
+  },
+  {
+    "word": "Polis",
+    "translation": "Police officer",
+    "level": "A2",
+    "example": "Polis kavşakta trafiği yönetiyordu."
+  },
+  {
+    "word": "İtfaiyeci",
+    "translation": "Firefighter",
+    "level": "A2",
+    "example": "İtfaiyeci yangını kısa sürede söndürdü."
+  },
+  {
+    "word": "Aşçı",
+    "translation": "Cook/Chef",
+    "level": "A2",
+    "example": "Aşçı yeni bir tarif denedi."
+  },
+  {
+    "word": "Garson",
+    "translation": "Waiter",
+    "level": "A2",
+    "example": "Garson siparişimizi hemen aldı."
+  },
+  {
+    "word": "Şoför",
+    "translation": "Driver",
+    "level": "A2",
+    "example": "Şoför bizi eve güvenle götürdü."
+  },
+  {
+    "word": "Pilot",
+    "translation": "Pilot",
+    "level": "A2",
+    "example": "Pilot uçağı yumuşak bir şekilde indirdi."
+  },
+  {
+    "word": "Hemşire",
+    "translation": "Nurse",
+    "level": "A2",
+    "example": "Hemşire hastaya iğne yaptı."
+  },
+  {
+    "word": "Mimar",
+    "translation": "Architect",
+    "level": "A2",
+    "example": "Mimar evin çizimlerini bize gösterdi."
+  },
+  {
+    "word": "Ressam",
+    "translation": "Painter",
+    "level": "B1",
+    "example": "Ressam tuvaline son fırça darbelerini attı."
+  },
+  {
+    "word": "Yazar",
+    "translation": "Writer",
+    "level": "B1",
+    "example": "Yazar yeni romanını tamamladı."
+  },
+  {
+    "word": "Gazeteci",
+    "translation": "Journalist",
+    "level": "B1",
+    "example": "Gazeteci olayı ilk haber yapan kişiydi."
+  },
+  {
+    "word": "Müzisyen",
+    "translation": "Musician",
+    "level": "B1",
+    "example": "Müzisyen sahnede gitar çaldı."
+  },
+  {
+    "word": "Çiftçi",
+    "translation": "Farmer",
+    "level": "B1",
+    "example": "Çiftçi tarlasını sabah erkenden sürdü."
+  },
+  {
+    "word": "Berber",
+    "translation": "Barber",
+    "level": "B1",
+    "example": "Berber saçımı çok güzel kesti."
+  },
+  {
+    "word": "Terzi",
+    "translation": "Tailor",
+    "level": "B1",
+    "example": "Terzi pantolonun paçasını kısalttı."
+  },
+  {
+    "word": "Eczacı",
+    "translation": "Pharmacist",
+    "level": "B1",
+    "example": "Eczacı bana ilaçların kullanımını anlattı."
+  },
+  {
+    "word": "Gitmek",
+    "translation": "To go",
+    "level": "A1",
+    "example": "Yarın tatile gitmeyi planlıyoruz."
+  },
+  {
+    "word": "Gelmek",
+    "translation": "To come",
+    "level": "A1",
+    "example": "Misafirler saat sekizde geldi."
+  },
+  {
+    "word": "Yemek",
+    "translation": "To eat",
+    "level": "A1",
+    "example": "Akşam yemeğini birlikte yedik."
+  },
+  {
+    "word": "İçmek",
+    "translation": "To drink",
+    "level": "A1",
+    "example": "Susadım, biraz su içeyim."
+  },
+  {
+    "word": "Uyumak",
+    "translation": "To sleep",
+    "level": "A1",
+    "example": "Dün gece çok geç uyudum."
+  },
+  {
+    "word": "Uyanmak",
+    "translation": "To wake up",
+    "level": "A1",
+    "example": "Bu sabah alarm çalmadan uyandım."
+  },
+  {
+    "word": "Koşmak",
+    "translation": "To run",
+    "level": "A1",
+    "example": "Her sabah parkta koşuyorum."
+  },
+  {
+    "word": "Yürümek",
+    "translation": "To walk",
+    "level": "A1",
+    "example": "İşe yürüyerek gitmeyi seviyorum."
+  },
+  {
+    "word": "Konuşmak",
+    "translation": "To speak",
+    "level": "A1",
+    "example": "Onunla telefonda uzun uzun konuştuk."
+  },
+  {
+    "word": "Dinlemek",
+    "translation": "To listen",
+    "level": "A1",
+    "example": "Yolda müzik dinlemeyi severim."
+  },
+  {
+    "word": "Görmek",
+    "translation": "To see",
+    "level": "A1",
+    "example": "Onu geçen hafta çarşıda gördüm."
+  },
+  {
+    "word": "Bakmak",
+    "translation": "To look",
+    "level": "A1",
+    "example": "Pencereden dışarıya baktı."
+  },
+  {
+    "word": "Okumak",
+    "translation": "To read",
+    "level": "A1",
+    "example": "Akşamları biraz kitap okurum."
+  },
+  {
+    "word": "Yazmak",
+    "translation": "To write",
+    "level": "A1",
+    "example": "Ona uzun bir mektup yazdım."
+  },
+  {
+    "word": "Öğrenmek",
+    "translation": "To learn",
+    "level": "A1",
+    "example": "Yeni bir dil öğrenmeye başladım.",
+    "image_query": "person learning something new"
+  },
+  {
+    "word": "Öğretmek",
+    "translation": "To teach",
+    "level": "A1",
+    "example": "Kardeşime yüzmeyi öğretiyorum.",
+    "image_query": "teacher teaching a student"
+  },
+  {
+    "word": "Çalışmak",
+    "translation": "To work/study",
+    "level": "A1",
+    "example": "Sınav için bütün gece çalıştı."
+  },
+  {
+    "word": "Dinlenmek",
+    "translation": "To rest",
+    "level": "A1",
+    "example": "Yorulunca biraz dinlenmeye ihtiyacım var."
+  },
+  {
+    "word": "Oynamak",
+    "translation": "To play",
+    "level": "A1",
+    "example": "Çocuklar bahçede top oynadı."
+  },
+  {
+    "word": "Gülmek",
+    "translation": "To laugh",
+    "level": "A1",
+    "example": "Şakasına hepimiz güldük."
+  },
+  {
+    "word": "Ağlamak",
+    "translation": "To cry",
+    "level": "A1",
+    "example": "Film çok dokunaklıydı, ağladım."
+  },
+  {
+    "word": "Sevmek",
+    "translation": "To love",
+    "level": "A1",
+    "example": "Onu çok seviyorum.",
+    "image_query": "two people showing affection"
+  },
+  {
+    "word": "Beklemek",
+    "translation": "To wait",
+    "level": "A2",
+    "example": "Otobüsü yarım saat bekledim."
+  },
+  {
+    "word": "Düşünmek",
+    "translation": "To think",
+    "level": "A2",
+    "example": "Bu konuyu uzun uzun düşündüm.",
+    "image_query": "person deep in thought"
+  },
+  {
+    "word": "Anlamak",
+    "translation": "To understand",
+    "level": "A2",
+    "example": "Sonunda konuyu tam olarak anladım.",
+    "image_query": "person having a realization"
+  },
+  {
+    "word": "Bilmek",
+    "translation": "To know",
+    "level": "A2",
+    "example": "Cevabı bilmiyordum.",
+    "image_query": "person recalling knowledge"
+  },
+  {
+    "word": "Unutmak",
+    "translation": "To forget",
+    "level": "A2",
+    "example": "Anahtarımı evde unuttum.",
+    "image_query": "person forgetting something"
+  },
+  {
+    "word": "Hatırlamak",
+    "translation": "To remember",
+    "level": "A2",
+    "example": "O günü hâlâ çok iyi hatırlıyorum.",
+    "image_query": "person remembering a memory"
+  },
+  {
+    "word": "Başlamak",
+    "translation": "To start",
+    "level": "A2",
+    "example": "Yeni işime pazartesi başlıyorum."
+  },
+  {
+    "word": "Bitirmek",
+    "translation": "To finish",
+    "level": "A2",
+    "example": "Ödevimi akşama kadar bitirdim."
+  },
+  {
+    "word": "Açmak",
+    "translation": "To open",
+    "level": "A2",
+    "example": "Pencereyi açıp içeriyi havalandırdım."
+  },
+  {
+    "word": "Kapatmak",
+    "translation": "To close",
+    "level": "A2",
+    "example": "Çıkarken ışığı kapatmayı unutma."
+  },
+  {
+    "word": "Almak",
+    "translation": "To take/buy",
+    "level": "A2",
+    "example": "Markette birkaç şey aldım."
+  },
+  {
+    "word": "Vermek",
+    "translation": "To give",
+    "level": "A2",
+    "example": "Ona doğum günü hediyesi verdim."
+  },
+  {
+    "word": "Satmak",
+    "translation": "To sell",
+    "level": "A2",
+    "example": "Eski arabasını komşusuna sattı."
+  },
+  {
+    "word": "Yapmak",
+    "translation": "To do/make",
+    "level": "A2",
+    "example": "Bu hafta sonu evde temizlik yaptım."
+  },
+  {
+    "word": "Kullanmak",
+    "translation": "To use",
+    "level": "A2",
+    "example": "Bu aleti nasıl kullanacağımı bilmiyorum."
+  },
+  {
+    "word": "Aramak",
+    "translation": "To search/call",
+    "level": "A2",
+    "example": "Seni bütün gün aradım."
+  },
+  {
+    "word": "Bulmak",
+    "translation": "To find",
+    "level": "A2",
+    "example": "Kaybettiğim anahtarı sonunda buldum."
+  },
+  {
+    "word": "Kaybetmek",
+    "translation": "To lose",
+    "level": "A2",
+    "example": "Maçı kaybedince çok üzüldük."
+  },
+  {
+    "word": "Büyük",
+    "translation": "Big",
+    "level": "A1",
+    "example": "Bu ev bizim için çok büyük."
+  },
+  {
+    "word": "Küçük",
+    "translation": "Small",
+    "level": "A1",
+    "example": "Yeni yavru kedi çok küçüktü."
+  },
+  {
+    "word": "Uzun",
+    "translation": "Long/Tall",
+    "level": "A1",
+    "example": "Saçlarını uzun süredir kesmemiş."
+  },
+  {
+    "word": "Kısa",
+    "translation": "Short",
+    "level": "A1",
+    "example": "Bu yol diğerinden daha kısa."
+  },
+  {
+    "word": "Yeni",
+    "translation": "New",
+    "level": "A1",
+    "example": "Bu yıl yeni bir araba aldık."
+  },
+  {
+    "word": "Eski",
+    "translation": "Old",
+    "level": "A1",
+    "example": "Bu eski fotoğrafları çok seviyorum."
+  },
+  {
+    "word": "Genç",
+    "translation": "Young",
+    "level": "A1",
+    "example": "O yaşına göre oldukça genç görünüyor."
+  },
+  {
+    "word": "Yaşlı",
+    "translation": "Elderly",
+    "level": "A1",
+    "example": "Yaşlı adam bankta oturup dinleniyordu."
+  },
+  {
+    "word": "Güzel",
+    "translation": "Beautiful",
+    "level": "A1",
+    "example": "Manzara oldukça güzeldi."
+  },
+  {
+    "word": "Çirkin",
+    "translation": "Ugly",
+    "level": "A1",
+    "example": "Bu renk bana biraz çirkin geldi."
+  },
+  {
+    "word": "İyi",
+    "translation": "Good",
+    "level": "A1",
+    "example": "Sınavda oldukça iyi bir sonuç aldım."
+  },
+  {
+    "word": "Kötü",
+    "translation": "Bad",
+    "level": "A1",
+    "example": "Dün gece kötü bir rüya gördüm."
+  },
+  {
+    "word": "Hızlı",
+    "translation": "Fast",
+    "level": "A1",
+    "example": "Bu araba gerçekten çok hızlı."
+  },
+  {
+    "word": "Yavaş",
+    "translation": "Slow",
+    "level": "A1",
+    "example": "İnternetimiz bugün çok yavaştı."
+  },
+  {
+    "word": "Kolay",
+    "translation": "Easy",
+    "level": "A1",
+    "example": "Bu soru bana kolay geldi."
+  },
+  {
+    "word": "Zor",
+    "translation": "Difficult",
+    "level": "A1",
+    "example": "Sınav beklediğimden çok zordu."
+  },
+  {
+    "word": "Sıcak",
+    "translation": "Hot",
+    "level": "A2",
+    "example": "Çorba hâlâ sıcaktı."
+  },
+  {
+    "word": "Soğuk",
+    "translation": "Cold",
+    "level": "A2",
+    "example": "Dışarıdaki hava epey soğuktu."
+  },
+  {
+    "word": "Temiz",
+    "translation": "Clean",
+    "level": "A2",
+    "example": "Odayı temiz tutmaya çalışıyorum."
+  },
+  {
+    "word": "Kirli",
+    "translation": "Dirty",
+    "level": "A2",
+    "example": "Ayakkabılarım çamurdan kirli oldu."
+  },
+  {
+    "word": "Zengin",
+    "translation": "Rich",
+    "level": "A2",
+    "example": "O ailenin oldukça zengin olduğu söyleniyor."
+  },
+  {
+    "word": "Fakir",
+    "translation": "Poor",
+    "level": "A2",
+    "example": "Köydeki bazı aileler oldukça fakirdi."
+  },
+  {
+    "word": "Mutlu",
+    "translation": "Happy",
+    "level": "A2",
+    "example": "Bu haberi alınca çok mutlu oldum.",
+    "image_query": "happy person smiling"
+  },
+  {
+    "word": "Üzgün",
+    "translation": "Sad",
+    "level": "A2",
+    "example": "Kötü haberi duyunca çok üzgün oldu.",
+    "image_query": "sad person"
+  },
+  {
+    "word": "Yorgun",
+    "translation": "Tired",
+    "level": "A2",
+    "example": "Uzun yolculuktan sonra çok yorgundum."
+  },
+  {
+    "word": "Enerjik",
+    "translation": "Energetic",
+    "level": "A2",
+    "example": "Sabahları oldukça enerjik hissediyorum."
+  },
+  {
+    "word": "Akıllı",
+    "translation": "Smart",
+    "level": "A2",
+    "example": "Bu köpek gerçekten çok akıllı.",
+    "image_query": "person solving a puzzle"
+  },
+  {
+    "word": "Cesur",
+    "translation": "Brave",
+    "level": "A2",
+    "example": "Tehlikeli anda oldukça cesur davrandı.",
+    "image_query": "brave person facing danger"
+  },
+  {
+    "word": "Sakin",
+    "translation": "Calm",
+    "level": "A2",
+    "example": "Deniz o gün çok sakindi.",
+    "image_query": "calm relaxed person"
+  },
+  {
+    "word": "Meşgul",
+    "translation": "Busy",
+    "level": "A2",
+    "example": "Bugün biraz meşgulüm."
+  },
+  {
+    "word": "Sevgi",
+    "translation": "Love",
+    "level": "B1",
+    "example": "Sevgi bir ailenin en önemli temelidir.",
+    "image_query": "people showing love"
+  },
+  {
+    "word": "Aşk",
+    "translation": "Romantic love",
+    "level": "B1",
+    "example": "Aşk bazen beklenmedik anda gelir.",
+    "image_query": "couple in love"
+  },
+  {
+    "word": "Nefret",
+    "translation": "Hatred",
+    "level": "B1",
+    "example": "Nefret hiçbir sorunu çözmez.",
+    "image_query": "person feeling anger"
+  },
+  {
+    "word": "Korku",
+    "translation": "Fear",
+    "level": "B1",
+    "example": "Korku bazen bizi harekete geçirir.",
+    "image_query": "person feeling scared"
+  },
+  {
+    "word": "Kızgınlık",
+    "translation": "Anger",
+    "level": "B1",
+    "example": "Kızgınlığı geçince olaya daha sakin baktı.",
+    "image_query": "angry person"
+  },
+  {
+    "word": "Üzüntü",
+    "translation": "Sadness",
+    "level": "B1",
+    "example": "Üzüntüsünü kimseyle paylaşmak istemedi.",
+    "image_query": "sad person"
+  },
+  {
+    "word": "Heyecan",
+    "translation": "Excitement",
+    "level": "B1",
+    "example": "Sınav öncesi heyecanını gizleyemedi.",
+    "image_query": "excited person"
+  },
+  {
+    "word": "Şaşkınlık",
+    "translation": "Surprise",
+    "level": "B1",
+    "example": "Haberi duyunca şaşkınlıktan konuşamadı.",
+    "image_query": "surprised person"
+  },
+  {
+    "word": "Gurur",
+    "translation": "Pride",
+    "level": "B1",
+    "example": "Başarısı ailesine büyük gurur verdi.",
+    "image_query": "proud person"
+  },
+  {
+    "word": "Utanç",
+    "translation": "Shame",
+    "level": "B1",
+    "example": "Hatasını fark edince utanç duydu.",
+    "image_query": "embarrassed person"
+  },
+  {
+    "word": "Kıskançlık",
+    "translation": "Jealousy",
+    "level": "B1",
+    "example": "Kıskançlık arkadaşlıklarını zorlaştırdı.",
+    "image_query": "jealous person"
+  },
+  {
+    "word": "Minnettarlık",
+    "translation": "Gratitude",
+    "level": "B1",
+    "example": "Ona yardımı için minnettarlığını ifade etti.",
+    "image_query": "grateful person"
+  },
+  {
+    "word": "Vicdan",
+    "translation": "Conscience",
+    "level": "B1",
+    "example": "Vicdanı ona doğruyu söyletti.",
+    "image_query": "person thinking deeply"
+  },
+  {
+    "word": "Adalet",
+    "translation": "Justice",
+    "level": "B1",
+    "example": "Adalet herkes için eşit olmalıdır.",
+    "image_query": "scales of justice"
+  },
+  {
+    "word": "Eşitlik",
+    "translation": "Equality",
+    "level": "B1",
+    "example": "Eşitlik toplumun temel değerlerindendir.",
+    "image_query": "people standing together equally"
+  },
+  {
+    "word": "Dürüstlük",
+    "translation": "Honesty",
+    "level": "B1",
+    "example": "Dürüstlük her ilişkinin temelidir.",
+    "image_query": "honest handshake"
+  },
+  {
+    "word": "Sadakat",
+    "translation": "Loyalty",
+    "level": "B2",
+    "example": "Sadakat uzun süren dostlukların anahtarıdır.",
+    "image_query": "loyal friends"
+  },
+  {
+    "word": "Güven",
+    "translation": "Trust",
+    "level": "B2",
+    "example": "Güven bir kez kaybedilince zor kazanılır.",
+    "image_query": "person trusting another"
+  },
+  {
+    "word": "Saygı",
+    "translation": "Respect",
+    "level": "B2",
+    "example": "Büyüklere saygı göstermeyi öğrendi.",
+    "image_query": "people showing respect"
+  },
+  {
+    "word": "Neşe",
+    "translation": "Joy",
+    "level": "B2",
+    "example": "Çocukların neşesi eve renk kattı.",
+    "image_query": "joyful person"
+  },
+  {
+    "word": "Hüzün",
+    "translation": "Melancholy",
+    "level": "B2",
+    "example": "Şarkının sözlerinde derin bir hüzün vardı.",
+    "image_query": "melancholic person"
+  },
+  {
+    "word": "Huzur",
+    "translation": "Serenity",
+    "level": "B2",
+    "example": "Doğada yürümek ona huzur veriyor.",
+    "image_query": "peaceful person meditating"
+  },
+  {
+    "word": "Kaygı",
+    "translation": "Anxiety",
+    "level": "B2",
+    "example": "Sınav öncesi kaygısı gitgide arttı.",
+    "image_query": "anxious person"
+  },
+  {
+    "word": "Pişmanlık",
+    "translation": "Regret",
+    "level": "B2",
+    "example": "Söylediklerinden dolayı pişmanlık duydu.",
+    "image_query": "regretful person"
+  },
+  {
+    "word": "Kararlılık",
+    "translation": "Determination",
+    "level": "B2",
+    "example": "Hedefine kararlılıkla ilerledi.",
+    "image_query": "determined person"
+  }
+]
